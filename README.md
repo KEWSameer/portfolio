@@ -1,10 +1,17 @@
+> **Note:** This is the earlier portfolio version. The current AWS-hosted portfolio is [Static-Portfolio-Hosting-inside-AWS](https://github.com/KEWSameer/Static-Portfolio-Hosting-inside-AWS).
+>
+> **Positioning:** IT Support → Cloud Infrastructure → AWS Cloud Security. Projects 1–3 of a planned six-project AWS security series are complete:
+> - Project 3: [AWS-Secure-VPC-Lab](https://github.com/KEWSameer/AWS-Secure-VPC-Lab)
+> - Project 2: [AWS-IAM-Security-Lab](https://github.com/KEWSameer/AWS-IAM-Security-Lab)
+> - Project 1: [Static-Portfolio-Hosting-inside-AWS](https://github.com/KEWSameer/Static-Portfolio-Hosting-inside-AWS)
+
 # Khalid Sameer — Portfolio
 
-A responsive, dark-themed personal portfolio for showcasing IT support experience, home labs, and technical skills. This is a portfolio site, not a CV or résumé page; it intentionally has no CV download or CV view.
+A responsive, dark-themed personal portfolio for showcasing IT support experience, home labs, and technical projects.
 
 ## Preview locally
 
-This is a static site with no build step or dependencies. Open `index.html` in a browser, or serve this folder with any static web server.
+This is a static site with no build step or dependencies. Open `index.html` in a browser, or serve this folder with any static file server.
 
 ## Edit the content
 
