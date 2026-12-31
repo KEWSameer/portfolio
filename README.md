@@ -7,11 +7,11 @@
 
 # Khalid Sameer — Portfolio
 
-A responsive, dark-themed personal portfolio for showcasing IT support experience, home labs, and technical projects.
+A responsive, dark-themed personal portfolio for showcasing IT support experience, home labs, and technical projects. This is a portfolio site, not a CV; keep the public presentation focused on roles, experience, projects, and skills.
 
 ## Preview locally
 
-This is a static site with no build step or dependencies. Open `index.html` in a browser, or serve this folder with any static file server.
+This is a static site with no build step or dependencies. Open `index.html` in a browser, or serve this folder with a static web server.
 
 ## Edit the content
 
