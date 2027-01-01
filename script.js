@@ -3,16 +3,17 @@ const byId = (id) => document.getElementById(id);
 
 function render() {
   if (!data) return;
-  document.title = `${data.person.name} — IT Support Portfolio`;
+  document.title = `${data.person.name} — Junior Cloud Engineer Candidate`;
   byId("hero-intro").textContent = data.person.intro;
   byId("hero-location").textContent = data.person.location;
   byId("about-lead").textContent = data.person.aboutLead;
   byId("about-detail").textContent = data.person.aboutDetail;
-  byId("hero-email").href = `mailto:${data.person.email}`;
-  byId("contact-email").href = `mailto:${data.person.email}`;
+  byId("hero-linkedin").href = data.person.linkedin;
+  byId("contact-linkedin").href = data.person.linkedin;
+  byId("contact-linkedin-link").href = data.person.linkedin;
   byId("contact-location").textContent = data.person.location;
   byId("contact-github").href = data.person.github;
-  byId("copyright").textContent = `© ${new Date().getFullYear()} ${data.person.shortName}`;
+  byId("copyright").textContent = `© ${new Date().getFullYear()} ${data.person.name}`;
 
   byId("highlights").innerHTML = data.highlights.map((item) => `
     <div class="proof-item"><span class="proof-value">${item.value}</span><span class="proof-label">${item.label}</span></div>
@@ -28,7 +29,7 @@ function render() {
 
   byId("project-list").innerHTML = data.projects.map((item, index) => `
     <article class="project-card">
-      <div class="project-top"><span class="project-index">0${index + 1} / PROJECT</span><span class="project-type">${item.type}</span></div>
+      <div class="project-top"><span class="project-index">${String(index + 1).padStart(2, "0")} / PROJECT</span><span class="project-type">${item.type}</span></div>
       <h3>${item.title}</h3><p>${item.description}</p>
       <div class="tag-list">${item.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}</div>
       <a class="project-link" href="${item.url}" target="_blank" rel="noreferrer">${item.linkLabel} <span aria-hidden="true">↗</span></a>
