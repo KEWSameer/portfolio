@@ -1,13 +1,21 @@
-> **Note:** This is the earlier portfolio version. The current AWS-hosted portfolio is [Static-Portfolio-Hosting-inside-AWS](https://github.com/KEWSameer/Static-Portfolio-Hosting-inside-AWS).
->
-> **Positioning:** IT Support → Cloud Infrastructure → AWS Cloud Security. Projects 1–3 of a planned six-project AWS security series are complete:
-> - Project 3: [AWS-Secure-VPC-Lab](https://github.com/KEWSameer/AWS-Secure-VPC-Lab)
-> - Project 2: [AWS-IAM-Security-Lab](https://github.com/KEWSameer/AWS-IAM-Security-Lab)
-> - Project 1: [Static-Portfolio-Hosting-inside-AWS](https://github.com/KEWSameer/Static-Portfolio-Hosting-inside-AWS)
+# Khalid Ebne Walid Sameer — Portfolio
 
-# Khalid Sameer — Portfolio
+**Junior Cloud Engineer Candidate | AWS Cloud Security Projects (3 of 6 Complete) | IT Support & QA Foundation | Dhaka, Bangladesh**
 
-A responsive, dark-themed personal portfolio for showcasing IT support experience, home labs, and technical projects. This is a portfolio site, not a CV; keep the public presentation focused on roles, experience, projects, and skills.
+A responsive, dark-themed personal portfolio showcasing AWS cloud security projects, IT support and QA experience, systems and networking labs, and technical skills. Khalid is targeting Junior Cloud Engineer, Cloud Support Associate, Technical Support Engineer, and Junior System Administrator roles.
+
+- GitHub: https://github.com/KEWSameer
+- LinkedIn: https://www.linkedin.com/in/khalid-ebne-walid-sameer/
+
+## Featured AWS cloud security projects
+
+Projects 1–3 of a planned six-project AWS cloud security series are complete:
+
+- Project 3: [AWS Secure VPC Lab](https://github.com/KEWSameer/AWS-Secure-VPC-Lab)
+- Project 2: [AWS IAM Security Lab](https://github.com/KEWSameer/AWS-IAM-Security-Lab)
+- Project 1: [Secure Static Portfolio on S3 + CloudFront OAC](https://github.com/KEWSameer/Static-Portfolio-Hosting-inside-AWS)
+
+The portfolio also features IT escalation analysis (155 escalations), Windows Server/Active Directory, Ubuntu hardening, Wireshark analysis, and inter-VLAN routing projects.
 
 ## Preview locally
 
